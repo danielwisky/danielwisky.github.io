@@ -30,6 +30,11 @@
   card: /assets/img/photos/cards/atualizando-dependencias-projeto-maven.webp
   thumb: /assets/img/photos/thumbs/atualizando-dependencias-projeto-maven.webp
   og: /assets/img/photos/og/atualizando-dependencias-projeto-maven.jpg
+"big-o-na-pratica":
+  cover: /assets/img/photos/big-o-na-pratica.webp
+  card: /assets/img/photos/cards/big-o-na-pratica.webp
+  thumb: /assets/img/photos/thumbs/big-o-na-pratica.webp
+  og: /assets/img/photos/og/big-o-na-pratica.jpg
 "bug-do-ano-2038":
   cover: /assets/img/photos/bug-do-ano-2038.webp
   card: /assets/img/photos/cards/bug-do-ano-2038.webp
@@ -110,6 +115,11 @@
   card: /assets/img/photos/cards/commits-semanticos.webp
   thumb: /assets/img/photos/thumbs/commits-semanticos.webp
   og: /assets/img/photos/og/commits-semanticos.jpg
+"como-guardar-senhas":
+  cover: /assets/img/photos/como-guardar-senhas.webp
+  card: /assets/img/photos/cards/como-guardar-senhas.webp
+  thumb: /assets/img/photos/thumbs/como-guardar-senhas.webp
+  og: /assets/img/photos/og/como-guardar-senhas.jpg
 "como-se-tornar-programador-destacar-mercado-trabalho":
   cover: /assets/img/photos/como-se-tornar-programador-destacar-mercado-trabalho.webp
   card: /assets/img/photos/cards/como-se-tornar-programador-destacar-mercado-trabalho.webp
