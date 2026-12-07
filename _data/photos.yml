@@ -310,6 +310,11 @@
   card: /assets/img/photos/cards/jquery-alteracao-formulario.webp
   thumb: /assets/img/photos/thumbs/jquery-alteracao-formulario.webp
   og: /assets/img/photos/og/jquery-alteracao-formulario.jpg
+"lei-de-little":
+  cover: /assets/img/photos/lei-de-little.webp
+  card: /assets/img/photos/cards/lei-de-little.webp
+  thumb: /assets/img/photos/thumbs/lei-de-little.webp
+  og: /assets/img/photos/og/lei-de-little.jpg
 "logs-que-ajudam-a-debugar":
   cover: /assets/img/photos/logs-que-ajudam-a-debugar.webp
   card: /assets/img/photos/cards/logs-que-ajudam-a-debugar.webp
