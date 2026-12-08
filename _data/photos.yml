@@ -120,6 +120,11 @@
   card: /assets/img/photos/cards/como-guardar-senhas.webp
   thumb: /assets/img/photos/thumbs/como-guardar-senhas.webp
   og: /assets/img/photos/og/como-guardar-senhas.jpg
+"como-sair-do-vim":
+  cover: /assets/img/photos/como-sair-do-vim.webp
+  card: /assets/img/photos/cards/como-sair-do-vim.webp
+  thumb: /assets/img/photos/thumbs/como-sair-do-vim.webp
+  og: /assets/img/photos/og/como-sair-do-vim.jpg
 "como-se-tornar-programador-destacar-mercado-trabalho":
   cover: /assets/img/photos/como-se-tornar-programador-destacar-mercado-trabalho.webp
   card: /assets/img/photos/cards/como-se-tornar-programador-destacar-mercado-trabalho.webp
