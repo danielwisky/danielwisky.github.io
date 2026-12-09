@@ -315,6 +315,11 @@
   card: /assets/img/photos/cards/jquery-alteracao-formulario.webp
   thumb: /assets/img/photos/thumbs/jquery-alteracao-formulario.webp
   og: /assets/img/photos/og/jquery-alteracao-formulario.jpg
+"lei-de-conway":
+  cover: /assets/img/photos/lei-de-conway.webp
+  card: /assets/img/photos/cards/lei-de-conway.webp
+  thumb: /assets/img/photos/thumbs/lei-de-conway.webp
+  og: /assets/img/photos/og/lei-de-conway.jpg
 "lei-de-little":
   cover: /assets/img/photos/lei-de-little.webp
   card: /assets/img/photos/cards/lei-de-little.webp
