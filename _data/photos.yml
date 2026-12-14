@@ -320,6 +320,11 @@
   card: /assets/img/photos/cards/lei-de-conway.webp
   thumb: /assets/img/photos/thumbs/lei-de-conway.webp
   og: /assets/img/photos/og/lei-de-conway.jpg
+"lei-de-hofstadter":
+  cover: /assets/img/photos/lei-de-hofstadter.webp
+  card: /assets/img/photos/cards/lei-de-hofstadter.webp
+  thumb: /assets/img/photos/thumbs/lei-de-hofstadter.webp
+  og: /assets/img/photos/og/lei-de-hofstadter.jpg
 "lei-de-little":
   cover: /assets/img/photos/lei-de-little.webp
   card: /assets/img/photos/cards/lei-de-little.webp
