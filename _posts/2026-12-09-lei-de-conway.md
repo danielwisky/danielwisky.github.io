@@ -11,7 +11,7 @@ Isso tem nome: Lei de Conway. Ela costuma aparecer em palestra de microsserviço
 
 ## Um artigo recusado
 
-Em 1967, Melvin Conway mandou um artigo chamado *How Do Committees Invent?* para a Harvard Business Review. A revista recusou, segundo ele, porque o autor não tinha provado a tese. Ele então mandou para a Datamation, a principal revista de TI da época, que publicou o texto em abril de 1968.
+Em 1967, Melvin Conway mandou um artigo chamado *How Do Committees Invent?* para a Harvard Business Review. A revista recusou, segundo ele, porque o autor não tinha provado a tese. Ele então mandou para a Datamation, uma revista de TI da época, que publicou o texto em abril de 1968.
 
 Quem deu o nome de "Lei de Conway" foi Fred Brooks, que citou o artigo em *The Mythical Man-Month*. O nome pegou.
 
@@ -21,7 +21,7 @@ A versão que circula por aí é esta:
 
 Ou seja: qualquer organização que projeta um sistema (no sentido amplo) vai produzir um projeto cuja estrutura é uma cópia da estrutura de comunicação da organização.
 
-Um detalhe curioso: essa frase não está no artigo de 1968. É uma versão informal que o próprio Conway publicou depois no site dele. Numa nota escrita 42 anos após a publicação, ele brinca que o artigo conseguiu ser publicado com a tese no antepenúltimo parágrafo. No texto original, a conclusão diz que as organizações que projetam sistemas são *constrained* (limitadas, obrigadas) a produzir projetos que são cópias das suas estruturas de comunicação.
+Um detalhe curioso: essa frase não está no artigo de 1968. É uma versão que o próprio Conway apresenta no site dele. Numa nota escrita 42 anos após a publicação, ele brinca que o artigo conseguiu ser publicado com a tese no antepenúltimo parágrafo. No texto original, a conclusão diz que as organizações que projetam sistemas são *constrained* (limitadas, obrigadas) a produzir projetos que são cópias das suas estruturas de comunicação.
 
 Repare na palavra "comunicação". A lei não fala do organograma oficial, fala de quem conversa com quem. O próprio Conway explica por que as duas coisas costumam se parecer: na medida em que o protocolo da organização restringe a comunicação às linhas de comando, a estrutura de comunicação fica parecida com a estrutura administrativa. Para ele, esse é um dos motivos pelos quais organizações com estrutura militar projetam sistemas que se parecem com os seus organogramas. Mas o que conta mesmo é a comunicação.
 
@@ -33,7 +33,7 @@ Pense num sistema como um grafo: cada nó é um subsistema e cada aresta é uma 
 
 Daí sai a conclusão: a estrutura do sistema espelha a estrutura de comunicação de quem o projetou. Conway chama essa relação de homomorfismo: ela preserva a estrutura, mas não precisa ser um para um. Se um mesmo grupo projetou dois subsistemas, os dois "colapsam" num único nó do lado da organização.
 
-Logo no começo do artigo, Conway faz uma observação complementar, e é a mais interessante. Se dois grupos não conversam, existe uma classe inteira de soluções que eles simplesmente não conseguem construir, porque elas dependeriam de uma comunicação que não existe. Nas palavras do artigo, não existe grupo de projeto que seja ao mesmo tempo organizado e imparcial: o simples ato de dividir o trabalho entre times já tomou decisões de arquitetura, de forma explícita ou não.
+No artigo, Conway faz uma observação complementar, e é a mais interessante. Se dois grupos não conversam, existe uma classe inteira de soluções que eles simplesmente não conseguem construir, porque elas dependeriam de uma comunicação que não existe. Nas palavras do artigo, não existe grupo de projeto que seja ao mesmo tempo organizado e imparcial: o simples ato de dividir o trabalho entre times já tomou decisões de arquitetura, de forma explícita ou não.
 
 ## Os exemplos do artigo
 
@@ -49,9 +49,9 @@ O artigo termina pedindo uma filosofia de gestão que não parta do pressuposto 
 
 A Harvard Business Review recusou o artigo por falta de prova, mas a hipótese foi testada empiricamente décadas depois.
 
-Um desses testes é um estudo de Alan MacCormack, John Rusnak e Carliss Baldwin, da Harvard Business School e do MIT, chamado *Exploring the Duality between Product and Organizational Architectures: A Test of the "Mirroring" Hypothesis*. A ideia foi aproveitar um experimento natural: comparar produtos que fazem a mesma coisa, mas foram feitos por organizações muito diferentes. De um lado, empresas comerciais, em que os participantes são fortemente acoplados (em objetivos, estrutura e comportamento). Do outro, comunidades open source, com participantes muito mais soltos.
+Um desses testes é um estudo de Alan MacCormack, John Rusnak e Carliss Baldwin, publicado como working paper da Harvard Business School, chamado *Exploring the Duality between Product and Organizational Architectures: A Test of the "Mirroring" Hypothesis*. A ideia foi aproveitar um experimento natural: comparar produtos que fazem a mesma coisa, mas foram feitos por organizações muito diferentes. De um lado, empresas comerciais, em que os participantes são fortemente acoplados (em objetivos, estrutura e comportamento). Do outro, comunidades open source, com participantes muito mais soltos.
 
-A hipótese era que as organizações mais soltas produziriam código mais modular. Eles compararam cinco categorias de produto, como editor de texto (AbiWord contra StarWriter), planilha (Gnumeric contra StarCalc) e sistema operacional (Linux contra Solaris e também contra o XNU, o núcleo do macOS), e mediram o quanto uma mudança num componente tende a se propagar para os outros. Em todos os pares, o produto da organização mais solta era bem mais modular, com diferenças de até oito vezes. Os autores ainda discutem um caso curioso: o Gnumeric tinha um acoplamento mais alto do que os outros projetos open source. Uma explicação possível é que planilhas exigem arquiteturas mais integradas. A outra é que o Gnumeric não era, na prática, feito por uma organização solta, e olhando os contribuidores eles concluíram que o desenvolvimento estava concentrado em poucas pessoas, o que também é consistente com a hipótese.
+A hipótese era que as organizações mais soltas produziriam código mais modular. Eles compararam cinco categorias de produto, como editor de texto (AbiWord contra StarWriter), planilha (Gnumeric contra StarCalc) e sistema operacional (Linux contra Solaris e também contra o XNU, o núcleo do macOS), e mediram o quanto uma mudança num componente tende a se propagar para os outros. Em todos os pares, o produto da organização mais solta era bem mais modular, com diferenças de até oito vezes (segundo o working paper). Os autores ainda discutem um caso curioso: o Gnumeric tinha um acoplamento mais alto do que os outros projetos open source. Uma explicação possível é que planilhas exigem arquiteturas mais integradas. A outra é que o Gnumeric não era, na prática, feito por uma organização solta, e olhando os contribuidores eles concluíram que o desenvolvimento estava concentrado em poucas pessoas, o que também é consistente com a hipótese.
 
 Cinco pares é uma amostra pequena, e os próprios autores discutem as limitações. Mas é uma evidência de que a lei não é só uma frase bonita.
 
@@ -61,7 +61,7 @@ Martin Fowler conta, no artigo dele sobre o tema, a história de um arquiteto qu
 
 Alguns padrões que costumam aparecer:
 
-**Times divididos por camada.** Um time de front-end, um de back-end e um de banco de dados. O sistema sai em camadas bem separadas, o que parece organizado no diagrama. O problema é que quase toda funcionalidade atravessa as três camadas, e exige colaboração próxima entre os três times. Fowler cita exatamente esse caso como um desencontro comum com a lei.
+**Times divididos por camada.** Um time de front-end, um de back-end e um de banco de dados. O sistema sai em camadas bem separadas, o que parece organizado no diagrama. O problema é que quase toda funcionalidade atravessa as três camadas, e exige colaboração próxima entre os três times. Fowler cita exatamente esse caso como problemático.
 
 **O serviço que é de todo mundo.** Um módulo compartilhado que vários times alteram, sem um dono claro. Ele tende a acumular acoplamento, porque é o lugar onde times que não conversam se encontram, e cada um mexe do seu jeito.
 
@@ -69,7 +69,7 @@ Alguns padrões que costumam aparecer:
 
 **Reorganizações que mudam a arquitetura sem ninguém decidir.** Dois times são fundidos, e com o tempo os dois serviços deles começam a se acoplar, porque agora é fácil conversar. Um time é dividido, e um serviço que era coeso começa a ganhar uma costura no meio.
 
-Fowler também lembra o lado tranquilo: uma ou duas dúzias de pessoas conseguem se comunicar de forma intensa e informal, então pela lei elas tendem a criar um monolito, e está tudo bem. A lei começa a pesar quando é preciso organizar as pessoas em vários times.
+Fowler também lembra o lado tranquilo: uma dúzia ou duas de pessoas conseguem se comunicar de forma intensa e informal, então pela lei elas tendem a criar um monolito, e está tudo bem. A lei começa a pesar quando é preciso organizar as pessoas em vários times.
 
 ## A manobra inversa
 
@@ -107,4 +107,4 @@ A Lei de Conway diz que um sistema acaba refletindo a estrutura de comunicação
 
 A lei não é boa nem ruim. Ela é uma força que age de qualquer jeito, e a escolha é entre deixá-la agir por acidente ou levá-la em conta. A manobra inversa é uma forma de fazer isso de propósito, mas não é mágica: times e código precisam mudar juntos.
 
-E da próxima vez que você estiver numa reunião discutindo por que um sistema ficou do jeito que ficou, vale olhar menos para o diagrama de arquitetura e mais para quem conversa com quem (e, quase sempre, para o organograma).
+E da próxima vez que você estiver numa reunião discutindo por que um sistema ficou do jeito que ficou, vale olhar menos para o diagrama de arquitetura e mais para quem conversa com quem (e talvez para o organograma).

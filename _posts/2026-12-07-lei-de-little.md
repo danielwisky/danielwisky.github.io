@@ -47,7 +47,7 @@ São 300 requisições querendo uma thread, e só existem 200. As que sobram fic
 
 Isso explica por que [timeouts](/2026-10-16-timeouts-e-propagacao-de-deadline/) e o [bulkhead pattern](/2026-10-14-bulkhead-pattern/) importam tanto. O timeout coloca um teto no W. O bulkhead coloca um teto no L de cada dependência, para que uma delas não consuma todas as threads.
 
-As [virtual threads](/2026-09-22-virtual-threads-java/) mudam a conta do lado das threads, porque deixam de ser um recurso escasso. Mas a Lei de Little continua valendo para tudo o que está atrás delas, e o próximo recurso escasso costuma ser o banco.
+As [virtual threads](/2026-09-22-virtual-threads-java/) mudam a conta do lado das threads, porque deixam de ser um recurso escasso. Mas a Lei de Little continua valendo para tudo o que está atrás delas, e o próximo recurso escasso pode ser o banco.
 
 ## Por que o pool de conexões esgotou
 
