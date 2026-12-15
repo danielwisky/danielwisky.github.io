@@ -154,7 +154,7 @@ Arbitrary<Pedido> pedidos() {
 }
 ```
 
-O `Combinators.combine` junta geradores independentes num gerador do objeto composto. Vale preferir esse tipo de construção a gerar qualquer coisa e descartar o que não serve. O jqwik tem `Assume.that(...)` para descartar entradas, mas se ele descartar demais (mais de cinco entradas descartadas para cada aceita, por padrão), a propriedade é marcada como *exhausted*, e o teste não testou quase nada.
+O `Combinators.combine` junta geradores independentes num gerador do objeto composto. Vale preferir esse tipo de construção a gerar qualquer coisa e descartar o que não serve. O jqwik tem `Assume.that(...)` para descartar entradas, mas se ele descartar demais (por padrão, mais de cinco entradas geradas para cada aceita), a propriedade é marcada como *exhausted*, e o teste não testou quase nada.
 
 ## E a aleatoriedade, não deixa o teste flaky?
 

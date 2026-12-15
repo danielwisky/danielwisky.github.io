@@ -49,7 +49,7 @@ Quando o IPv6 foi desenhado, com um espaço de endereços absurdamente maior, a 
 
 Alguém tentou. Em novembro de 2021, Seth Schoen, John Gilmore e Dave Täht, do projeto IPv4 Unicast Extensions, publicaram o draft *Unicast Use of the Formerly Reserved 127/8*. A proposta era encolher o loopback para `127.0.0.0/16` (65.536 endereços, de `127.0.0.0` a `127.0.255.255`) e liberar o resto, de `127.1.0.0` em diante, para uso normal na internet.
 
-O argumento era direto: com o IPv4 esgotado, não há justificativa para gastar 1/256 de todos os endereços com uma função que, na prática, usa um endereço só. O draft passou por oito revisões, a última em junho de 2025, e expirou em dezembro de 2025 sem virar RFC. Mesmo que fosse aprovado, todo sistema operacional, roteador e firewall do planeta teria que ser atualizado para tratar esses endereços como roteáveis, e o bloco continua lá, reservado.
+O argumento era direto: com o IPv4 esgotado, não há justificativa para gastar 1/256 de todos os endereços com uma função que, na prática, usa um endereço só. O draft chegou à versão 08, publicada em junho de 2025, e expirou em dezembro de 2025 sem virar RFC. Mesmo que fosse aprovado, todo sistema operacional, roteador e firewall do planeta teria que ser atualizado para tratar esses endereços como roteáveis, e o bloco continua lá, reservado.
 
 ## O resto do bloco serve para alguma coisa?
 
@@ -89,7 +89,7 @@ Repare no *SHOULD*. Não é *MUST*, e é por isso que, em teoria, `localhost` ai
 
 Saber que `localhost` e `127.0.0.1` não são exatamente a mesma coisa resolve alguns bugs bem chatos.
 
-**`localhost` pode ser IPv6.** Como o `/etc/hosts` tem as duas linhas, `localhost` pode resolver para `::1` antes de `127.0.0.1`. Se o seu servidor escuta só em `127.0.0.1` e o cliente tenta `::1` primeiro, você recebe um `connection refused` que não faz sentido nenhum. Isso ficou famoso no Node.js 17, que passou a respeitar a ordem devolvida pelo sistema em vez de preferir IPv4, e muita gente viu `ECONNREFUSED ::1:3000` do dia para a noite.
+**`localhost` pode ser IPv6.** Como o `/etc/hosts` tem as duas linhas, `localhost` pode resolver para `::1` antes de `127.0.0.1`. Se o seu servidor escuta só em `127.0.0.1` e o cliente tenta `::1` primeiro, você recebe um `connection refused` que não faz sentido nenhum. Isso ficou famoso no Node.js 17, que passou a respeitar a ordem devolvida pelo sistema em vez de preferir IPv4, e quem tinha servidor escutando só em IPv4 passou a ver `ECONNREFUSED ::1:3000`.
 
 **No MySQL, `localhost` nem é rede.** Em sistemas Unix, o cliente do MySQL trata o host `localhost` de forma especial e se conecta pelo **socket Unix**, não por TCP. Se você quer TCP de verdade, precisa usar `127.0.0.1` (ou `--protocol=TCP`). Na prática, `-h localhost` e `-h 127.0.0.1` podem se comportar de jeitos diferentes: um usa o arquivo de socket, o outro depende do servidor aceitar conexões TCP.
 

@@ -7,7 +7,7 @@ tags: [Estruturas de Dados, Performance]
 
 Big O tem fama de assunto de entrevista: decora a tabela, responde que busca binária é O(log n) e esquece até a próxima entrevista. No dia a dia, quase ninguém para e calcula a complexidade de um método.
 
-Mesmo assim, uma parte considerável da lentidão em produção tem uma origem parecida: um algoritmo que cresce mais rápido do que deveria e que ninguém percebeu, porque com os dados de teste ele era instantâneo. E, no sentido contrário, muito código fica mais complicado do que precisava porque alguém trocou uma solução simples por uma "mais eficiente" que nunca ia fazer diferença.
+Mesmo assim, parte da lentidão em produção tem uma origem parecida: um algoritmo que cresce mais rápido do que deveria e que ninguém percebeu, porque com os dados de teste ele era instantâneo. E, no sentido contrário, muito código fica mais complicado do que precisava porque alguém trocou uma solução simples por uma "mais eficiente" que nunca ia fazer diferença.
 
 ## O que a notação diz (e o que não diz)
 
@@ -141,4 +141,4 @@ Repare no padrão. Com 10 mil elementos, a versão quadrática leva 18 ms. É ma
 
 Big O não serve para decidir se o código é rápido. Serve para prever o que acontece quando a entrada crescer. Um O(n²) com n limitado e pequeno é perfeitamente aceitável, e às vezes é a escolha mais rápida, como o próprio JDK mostra. Um O(n²) com n que depende do cliente, do tamanho do arquivo ou da idade do sistema é um incidente esperando para acontecer.
 
-É por isso que um O(n²) que ninguém percebeu é tão perigoso. Bruce Dawson, que já escreveu vários posts sobre algoritmos quadráticos encontrados no Windows e em outros softwares, resumiu no que ele chama de [primeira lei da computação de Dawson](https://randomascii.wordpress.com/2019/12/08/on2-again-now-in-wmi/): O(n²) é o ponto ideal dos algoritmos que escalam mal, rápido o bastante para chegar à produção e lento o bastante para derrubar tudo quando chega lá. A correção, na maioria dos casos, é uma linha: trocar a `List` por um `Set` ou um `Map`. O difícil é perceber que precisava trocar.
+É por isso que um O(n²) que ninguém percebeu é tão perigoso. Bruce Dawson, que já escreveu vários posts sobre algoritmos quadráticos encontrados no Windows e em outros softwares, resumiu no que ele chama de [primeira lei da computação de Dawson](https://randomascii.wordpress.com/2019/12/08/on2-again-now-in-wmi/): O(n²) é o ponto ideal dos algoritmos que escalam mal, rápido o bastante para chegar à produção e lento o bastante para derrubar tudo quando chega lá. A correção, em muitos casos, é uma linha: trocar a `List` por um `Set` ou um `Map`. O difícil é perceber que precisava trocar.

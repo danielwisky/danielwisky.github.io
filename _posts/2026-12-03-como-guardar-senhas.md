@@ -5,9 +5,9 @@ subtitle: "Por que SHA-256 não serve para senha, o que o salt e o pepper resolv
 tags: [Programação, Segurança]
 ---
 
-Todo sistema com login vai, mais cedo ou mais tarde, ter o banco de dados copiado por alguém que não deveria. Pode ser um backup esquecido num bucket público, uma SQL injection, um dump que alguém levou para "testar localmente". A pergunta não é se vai acontecer, é o que a pessoa consegue fazer com a tabela de usuários quando acontecer.
+Todo sistema com login deveria partir do princípio de que, um dia, o banco de dados pode ser copiado por alguém que não deveria. Pode ser um backup esquecido num bucket público, uma SQL injection, um dump que alguém levou para "testar localmente". A pergunta útil não é se vai acontecer, é o que a pessoa consegue fazer com a tabela de usuários quando acontecer.
 
-Se as senhas estão guardadas do jeito certo, a resposta é: muito pouco. Se não estão, ela tem em mãos a senha do e-mail, do banco e do streaming de boa parte dos seus usuários, porque a maioria das pessoas repete senha.
+Se as senhas estão guardadas do jeito certo, a resposta é: muito pouco. Se não estão, ela tem em mãos a senha do e-mail, do banco e do streaming de boa parte dos seus usuários, porque muita gente repete senha.
 
 ## O que não fazer
 
@@ -45,7 +45,7 @@ A boa notícia é que você quase nunca vai lidar com o salt manualmente. Os alg
 
 ## O que fazer: funções lentas de propósito
 
-A solução é usar funções feitas para senha, que são lentas de propósito e têm um parâmetro de custo ajustável. A ideia é que verificar uma senha no login custe algumas dezenas ou centenas de milissegundos. Para o usuário, que faz login de vez em quando, isso é imperceptível. Para quem quer testar bilhões de palpites, é a diferença entre horas e séculos.
+A solução é usar funções feitas para senha, que são lentas de propósito e têm um parâmetro de custo ajustável. A ideia é que verificar uma senha no login custe algumas dezenas ou centenas de milissegundos. Para o usuário, que faz login de vez em quando, isso é imperceptível. Para quem quer testar bilhões de palpites, é a diferença entre minutos e anos.
 
 ### bcrypt
 
@@ -119,7 +119,7 @@ String hash = argon2.encode("minhaSenha123");
 
 Duas coisas para não fazer na mão. A primeira é gerar o salt: o encoder já faz isso, com um gerador seguro. A segunda é comparar hashes com `equals`. O `equals` de String para no primeiro caractere diferente, e o tempo da comparação pode vazar informação. Os encoders do Spring comparam em tempo constante. Se um dia você precisar comparar bytes sensíveis por conta própria, use `MessageDigest.isEqual`.
 
-Sobre o limite de 72 bytes do bcrypt: desde o Spring Security 6.3.8 e 6.4.4 (março de 2025, correção da CVE-2025-22228), o `BCryptPasswordEncoder` lança `IllegalArgumentException` no `encode` quando a senha passa disso. Valide o tamanho máximo da senha no cadastro e mostre uma mensagem clara, em vez de deixar a exceção chegar ao usuário.
+Sobre o limite de 72 bytes do bcrypt: desde o Spring Security 6.3.8 e 6.4.4 (março de 2025, correção da CVE-2025-22228), o `BCryptPasswordEncoder` lança `IllegalArgumentException` no `encode` (e também no `matches`) quando a senha passa disso. Valide o tamanho máximo da senha no cadastro e mostre uma mensagem clara, em vez de deixar a exceção chegar ao usuário.
 
 ## Pepper: um segredo fora do banco
 
