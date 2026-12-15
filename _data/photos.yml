@@ -335,6 +335,11 @@
   card: /assets/img/photos/cards/logs-que-ajudam-a-debugar.webp
   thumb: /assets/img/photos/thumbs/logs-que-ajudam-a-debugar.webp
   og: /assets/img/photos/og/logs-que-ajudam-a-debugar.jpg
+"lsm-tree-vs-b-tree":
+  cover: /assets/img/photos/lsm-tree-vs-b-tree.webp
+  card: /assets/img/photos/cards/lsm-tree-vs-b-tree.webp
+  thumb: /assets/img/photos/thumbs/lsm-tree-vs-b-tree.webp
+  og: /assets/img/photos/og/lsm-tree-vs-b-tree.jpg
 "metricas-red-use-sinais-de-ouro":
   cover: /assets/img/photos/metricas-red-use-sinais-de-ouro.webp
   card: /assets/img/photos/cards/metricas-red-use-sinais-de-ouro.webp
