@@ -21,7 +21,7 @@ Douglas Hofstadter é cientista cognitivo e escritor. A lei aparece no livro *G�
 
 O contexto não tem nada a ver com projetos de software. Hofstadter estava falando de programas de xadrez. Ele conta que, no começo do xadrez por computador, as pessoas estimavam que levaria dez anos até um programa ser campeão mundial. Passados os dez anos, o dia em que um computador seria campeão parecia ainda estar a mais de dez anos de distância. Ele apresenta isso como mais uma evidência da "bastante recursiva" Lei de Hofstadter.
 
-A história teve um final: em 1997, o Deep Blue, da IBM, venceu Garry Kasparov numa partida de seis jogos. Foi bem mais de dez anos depois das primeiras previsões.
+A história teve um final: em 1997, o Deep Blue, da IBM, venceu Garry Kasparov numa partida de seis jogos. Foi 18 anos depois da publicação do livro.
 
 ## A falácia do planejamento
 
@@ -50,7 +50,7 @@ Nos anos 1970, ele fazia parte de uma equipe que escrevia um currículo e um liv
 
 Então ele perguntou a Seymour Fox, especialista em desenvolvimento de currículos que estava na equipe, como tinham ido outras equipes parecidas. Fox, depois de pensar um pouco, respondeu que cerca de 40% delas nunca terminaram, e que as que terminaram levaram de sete a dez anos. E acrescentou que aquela equipe estava um pouco abaixo da média.
 
-A equipe seguiu em frente como se nada tivesse acontecido. O livro levou oito anos para ficar pronto e praticamente não foi usado. A lição que Kahneman tira da história não é que Fox acertou o número: o próprio Fox, que tinha os dados de outras equipes na cabeça, não usou esses dados quando fez a primeira estimativa junto com os colegas.
+A equipe seguiu em frente como se nada tivesse acontecido. O livro levou oito anos para ficar pronto e nunca foi usado. A lição que Kahneman tira da história não é que Fox acertou o número: o próprio Fox, que tinha os dados de outras equipes na cabeça, não usou esses dados quando fez a primeira estimativa junto com os colegas.
 
 Kahneman chama isso de diferença entre a **visão de dentro** e a **visão de fora**. Na visão de dentro, você olha para o seu projeto específico, imagina os passos e soma. Na visão de fora, você ignora os detalhes e pergunta: como costumam terminar projetos parecidos com este?
 
@@ -122,11 +122,11 @@ Ninguém planeja um projeto pensando em atrasar. Mesmo assim, a esmagadora maior
 
 A Lei de Hofstadter diz que levar a lei em conta não resolve. Na prática, algumas coisas ajudam bastante, mesmo que não zerem o problema.
 
-**Use a visão de fora.** Antes de estimar pelos passos, pergunte quanto tempo levaram tarefas parecidas. O seu histórico, o histórico do time, o quadro de tarefas antigas. A técnica formal se chama *reference class forecasting* (previsão por classe de referência) e foi proposta justamente como correção para a falácia do planejamento: você parte do resultado real de projetos parecidos e só depois ajusta pelo que o seu tem de diferente. Se as últimas cinco "integrações simples com API externa" levaram de quatro a oito dias, a próxima provavelmente também vai levar, por mais simples que pareça.
+**Use a visão de fora.** Antes de estimar pelos passos, pergunte quanto tempo levaram tarefas parecidas. O seu histórico, o histórico do time, o quadro de tarefas antigas. A técnica formal se chama *reference class forecasting* (previsão por classe de referência), baseada na visão de fora de Kahneman e Tversky e desenvolvida como método por Bent Flyvbjerg para corrigir a falácia do planejamento: você parte do resultado real de projetos parecidos e só depois ajusta pelo que o seu tem de diferente. Se as últimas cinco "integrações simples com API externa" levaram de quatro a oito dias, a próxima provavelmente também vai levar, por mais simples que pareça.
 
 **Estime com intervalos, não com um número.** "Dois dias" esconde a incerteza. "Entre dois e seis dias, provavelmente três" comunica muito mais. Se o intervalo ficou largo demais, isso é informação útil: significa que você ainda não entende a tarefa.
 
-**Quebre a tarefa em pedaços menores.** Existe um efeito estudado chamado *segmentation effect*: quando as pessoas estimam as partes separadamente, a soma costuma ficar maior do que a estimativa da tarefa inteira. Quebrar a tarefa força você a lembrar de partes que a visão geral esconde, como testes, migração, documentação e deploy.
+**Quebre a tarefa em pedaços menores.** Existe um efeito estudado chamado *segmentation effect*: quando as pessoas estimam as partes separadamente, a soma costuma ficar maior do que a estimativa da tarefa inteira. Quebrar a tarefa ajuda a lembrar de partes que a visão geral esconde, como testes, migração, documentação e deploy.
 
 **Separe estimativa de compromisso.** Estimativa é uma previsão sobre um futuro incerto. Prazo é um compromisso. Quando a estimativa vira prazo na mesma frase, a pressão empurra o número para baixo, e a falácia ganha uma ajuda extra.
 

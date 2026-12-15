@@ -7,7 +7,7 @@ tags: [História, Terminal]
 
 Você rodou um `git commit` sem o `-m`, e de repente a tela virou outra coisa. Tem um monte de `~` na esquerda, você digita e nada acontece do jeito esperado, aperta Ctrl+C e o editor responde com uma mensagem em vez de fechar. Parabéns: você está no Vim, e não sabe sair.
 
-Se serve de consolo, você está em boa companhia. A pergunta "How do I exit the Vim editor?" foi feita no Stack Overflow em agosto de 2012, e em 2017 o próprio Stack Overflow publicou um texto comemorando que [mais de um milhão de desenvolvedores](https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/) já tinham passado por ela. Nos horários de pico, eram cerca de 80 pessoas por hora presas no Vim.
+Se serve de consolo, você está em boa companhia. A pergunta "How do I exit the Vim editor?" foi feita no Stack Overflow em agosto de 2012, e em 2017 o próprio Stack Overflow publicou um texto comemorando que [mais de um milhão de desenvolvedores](https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/) já tinham passado por ela. Pela estimativa deles, nos picos dos dias úteis eram cerca de 80 pessoas por hora presas no Vim.
 
 Primeiro a resposta, depois a história de por que ela é tão estranha.
 
@@ -46,7 +46,7 @@ git config --global core.editor "nano"
 git config --global core.editor "code --wait"
 ```
 
-O Git procura o editor em `GIT_EDITOR`, depois em `core.editor`, depois nas variáveis `VISUAL` e `EDITOR`. Se nada estiver configurado, ele usa um padrão definido na compilação, que quase sempre é o `vi`. É por isso que tanta gente conhece o Vim sem nunca ter pedido.
+O Git procura o editor em `GIT_EDITOR`, depois em `core.editor`, depois nas variáveis `VISUAL` e `EDITOR`. Se nada estiver configurado, ele usa um padrão definido na compilação, que geralmente é o `vi`. É por isso que tanta gente conhece o Vim sem nunca ter pedido.
 
 Resolvido o problema imediato, vamos ao porquê.
 
@@ -66,7 +66,7 @@ Muito do que parece esquisito no Vim vem direto daqui. O `:s/velho/novo/g` que t
 
 ## O editor para mortais
 
-No outono de 1975, George Coulouris, do Queen Mary College, em Londres, começou a escrever uma versão do ed para os terminais com tela que o laboratório tinha acabado de comprar. Ele a chamou de **em**, de *editor for mortals*. No [relato do próprio Coulouris](http://www.coulouris.net/cs_history/em_story/), o nome veio depois de uma visita de Ken Thompson ao laboratório, quando Thompson disse que não precisava daquele tipo de editor: "não quero ver o estado do arquivo enquanto estou editando".
+No outono de 1975, George Coulouris, do Queen Mary College, em Londres, começou a escrever uma versão do ed para os terminais com tela que o laboratório tinha acabado de comprar. Ele a chamou de **em**, de *editor for mortals*. No [relato do próprio Coulouris](http://www.coulouris.net/cs_history/em_story/), o nome veio depois de uma visita de Ken Thompson ao laboratório, quando Thompson disse, nas palavras que Coulouris lembra, algo como "não quero ver o estado do arquivo enquanto estou editando".
 
 No verão de 1976, Coulouris passou uma temporada na Universidade da Califórnia em Berkeley e levou o em junto, numa fita DECtape. Lá, dois estudantes de pós-graduação, **Bill Joy** e **Chuck Haley**, começaram a mexer nele. Numa entrevista de 1984 para a *Unix Review*, Joy contou que eles tiraram partes do em e colocaram num editor chamado **en**, "que era na verdade o ed com algumas funções do em". Disso saiu o **ex**.
 
