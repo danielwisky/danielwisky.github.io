@@ -15,7 +15,7 @@ Antes de existir computador, "recortar e colar" (*cut and paste*) não era metá
 
 Quando os computadores começaram a editar texto, o nome veio junto. E quem mais ajudou a transformar isso no gesto que conhecemos foi **Larry Tesler**, que trabalhava no Xerox PARC nos anos 1970. Junto com Tim Mott, ele construiu o Gypsy, um editor de texto que usava mouse e deixava você selecionar um trecho e recortar, copiar e colar sem ficar trocando de "modo".
 
-Isso era uma bandeira pessoal do Tesler. Muitos editores da época eram **modais**: você estava num modo de inserir texto ou num modo de dar comandos, e a mesma tecla fazia coisas diferentes em cada um. Quem usa Vim sabe bem como é. Tesler achava isso hostil para quem não era especialista, e foi tão longe na campanha que chegou a usar uma placa de carro com os dizeres "NO MODES".
+Isso era uma bandeira pessoal do Tesler. Muitos editores da época eram **modais**: você estava num modo de inserir texto ou num modo de dar comandos, e a mesma tecla fazia coisas diferentes em cada um. Quem usa Vim sabe bem como é. Tesler achava isso hostil para quem não era especialista, e foi tão longe na campanha que, em 1995, já na Apple, tinha uma placa personalizada de carro, na Califórnia, com os dizeres "NOMODES".
 
 ## O Lisa escolheu as letras, o Mac popularizou
 
