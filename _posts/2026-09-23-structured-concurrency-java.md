@@ -62,7 +62,9 @@ Assim que uma das duas retorna com sucesso, a outra é cancelada na hora, sem pr
 
 Virtual threads tornaram barato disparar uma tarefa concorrente pra cada sub-chamada de I/O. Sem structured concurrency, isso tende a produzir código cheio de tarefas soltas, cada uma com seu próprio tratamento de erro e cancelamento. É desse tipo de código que saem os bugs que só aparecem em produção, sob carga, e são difíceis de reproduzir num ambiente controlado. A structured concurrency dá a essas tarefas baratas uma estrutura de ciclo de vida clara, do mesmo jeito que `try-with-resources` já faz com conexões e arquivos.
 
-A API já está bem perto de sair do preview: a forma geral dela vem da quinta rodada, com ajustes menores no Java 26 e no 27, e o JEP 543 propõe finalizá-la sem mais mudanças no Java 28.
+A API já está bem perto de sair do preview: a forma geral dela vem da quinta rodada, com ajustes menores no Java 26 e no 27, e o JEP 543 a finaliza sem mais mudanças no Java 28.
+
+> **Atualização (2026):** o JEP 543 já está integrado ao JDK 28, cujo lançamento (GA) está previsto para 9 de março de 2027. Até lá, no Java 27 a API continua em preview e exige `--enable-preview`.
 
 ## Conclusão
 

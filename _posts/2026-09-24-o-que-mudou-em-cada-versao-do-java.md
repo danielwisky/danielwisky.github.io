@@ -62,7 +62,7 @@ Também chegaram as *sequenced collections*, que finalmente deram um jeito padr�
 
 ## Java 22 em diante: os passos seguintes
 
-Nas versões mais recentes, o destaque é a Structured Concurrency, que eu detalhei [num post anterior](/2026-09-23-structured-concurrency-java/): já vai na sétima rodada de preview no Java 27 (JEP 533), dando um jeito de tratar um grupo de tarefas concorrentes como uma unidade só, com cancelamento e propagação de erro previsíveis. Ainda exige a flag `--enable-preview`, mas a forma geral da API vem da quinta rodada, com ajustes menores no 26 e no 27, e o JEP 543 já propõe finalizá-la no Java 28.
+Nas versões mais recentes, o destaque é a Structured Concurrency, que eu detalhei [num post anterior](/2026-09-23-structured-concurrency-java/): já vai na sétima rodada de preview no Java 27 (JEP 533), dando um jeito de tratar um grupo de tarefas concorrentes como uma unidade só, com cancelamento e propagação de erro previsíveis. Ainda exige a flag `--enable-preview`, mas a forma geral da API vem da quinta rodada, com ajustes menores no 26 e no 27, e o JEP 543 finaliza a API no Java 28, que já está em Rampdown Phase One, com lançamento previsto para 9 de março de 2027.
 
 O Java 25 também é a versão LTS mais recente, o que significa que é candidata natural pra quem está decidindo pra qual versão migrar depois do 17 ou do 21.
 

@@ -15,7 +15,7 @@ Pra quem administra cluster com muitos objetos pequenos, como aplicações que f
 
 ## G1 vira o coletor padrão em qualquer máquina
 
-O G1 (Garbage-First) é um coletor de lixo disponível desde o Java 7 e padrão geral desde o Java 9. Em vez de tratar o heap como poucas áreas grandes e contínuas, como fazem coletores mais simples, ele divide o heap em várias regiões de tamanho fixo e prioriza limpar primeiro as que têm mais objetos mortos, daí o nome. Isso permite pausas mais curtas e previsíveis, com a possibilidade de configurar um teto de pausa (por exemplo, 200ms) que a JVM tenta respeitar.
+O G1 (Garbage-First) é um coletor de lixo com suporte completo desde o Java 7 update 4 e padrão geral desde o Java 9. Em vez de tratar o heap como poucas áreas grandes e contínuas, como fazem coletores mais simples, ele divide o heap em várias regiões de tamanho fixo e prioriza limpar primeiro as que têm mais objetos mortos, daí o nome. Isso permite pausas mais curtas e previsíveis, com a possibilidade de configurar um teto de pausa (por exemplo, 200ms) que a JVM tenta respeitar.
 
 Até o JDK 26, porém, havia uma exceção: quando a JVM detectava uma máquina pequena, com poucos núcleos ou pouca memória, ela caía de volta pro Serial GC, um coletor mais simples, de thread única, pensado justamente pra ambientes com poucos recursos. O JEP 523 elimina essa exceção: agora o G1 é o padrão em qualquer máquina, grande ou pequena. Na prática, o comportamento fica mais previsível: o mesmo coletor roda tanto num container enxuto quanto num servidor grande, o que facilita comparar métricas de GC entre ambientes sem precisar levar em conta qual coletor está ativo em cada um.
 
