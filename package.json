@@ -11,7 +11,7 @@
   "devDependencies": {
     "lunr": "2.3.9",
     "lunr-languages": "1.24.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "terser": "^5.51.4"
   }
 }
